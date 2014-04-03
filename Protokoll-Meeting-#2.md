@@ -1,5 +1,3 @@
-# Protokoll Meeting #2
-
 * Projektname
   * NSM
   * NSM-online
