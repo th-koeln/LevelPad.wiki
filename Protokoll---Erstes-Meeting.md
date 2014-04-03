@@ -4,7 +4,7 @@
 * Studenten wissen nicht wo sie dran sind und können ihre Leistung nicht optimierung
 * Note kann schlecht kommuniziert werden.
 
-# Ziele / Funktionen
+## Ziele / Funktionen
 * Noten on the fly vergeben.
 * Zwischenstände kommunizieren
 *Niveaustufenmodell
