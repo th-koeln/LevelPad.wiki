@@ -43,3 +43,9 @@
 
 # Offene Fragen
 * Komplettes Ergebnis öffentlich machen?
+
+
+# Hausaufgaben
+* Volker: Datenbank-Modell
+* Dominik: Rollen-Modell
+* Christoph: "yo" - Projektinfrastuktur
