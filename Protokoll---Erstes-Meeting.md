@@ -7,7 +7,7 @@
 ## Ziele / Funktionen
 * Noten on the fly vergeben.
 * Zwischenstände kommunizieren
-*Niveaustufenmodell
+* Niveaustufenmodell
 	* Bauchgefühl in Sprache übersetzen
 	* Polaritäten abbilden
 		* Stufen für gute und schlechteste Lösung formulieren
