@@ -1,1 +1,1 @@
-![Datenmodell](https://github.com/fh-koeln/LevelPad/blob/master/Datenmodell.jpg)
+![Datenmodell](https://raw.githubusercontent.com/fh-koeln/LevelPad/master/Datenmodell.jpg)
