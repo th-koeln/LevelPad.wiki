@@ -1,0 +1,1 @@
+Das Theme basiert auf Bootstrap und ist mit [Bootswatchr](http://bootswatchr.com/) generiert worden. Theme zum importieren: https://www.dropbox.com/s/1qjzgkng2qc6r4b/levelpad
