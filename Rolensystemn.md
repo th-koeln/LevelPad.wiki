@@ -1,4 +1,5 @@
 # Basisrole
+Werden dem User Model direkt zugeordnet.
 
 * Student (student)
 * Dozent (lecturer)
