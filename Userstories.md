@@ -1,4 +1,4 @@
-#Allgemein
+#Gast
 
 * **Authentifizierung**  
 Als **User** muss ich mich am System mit CampusID und Passwort authentifizieren, damit ich Zugriff auf das System bekomme und das System mir die für mich vorgesehen Zugriffsrechte zuweist.
