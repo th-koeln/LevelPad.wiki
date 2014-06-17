@@ -21,10 +21,10 @@ Als **Student** möchte ich sehen an welche Veranstaltungen ich zur Zeit teilneh
 Als Student möchte ich zu jeder Veranstaltung das Semester, die Bezeichnung und die zugehörigen Dozenten übersichtlich angezeigt bekommen, damit ich über alle wichtigen Daten informiert bin.
 ## Zu einer Veranstaltung
 * **Auflistung der Deliverables**  
-Als ** Student ** möchte ich zu einer Veranstaltung alle zugehörigen Deliverables und deren Gewichtung aufgelistet bekommen, damit ich einen Überblick davon bekomme, welche Leistungen ich zum Bestehen der Veranstaltungen erfüllen muss.
+Als **Student** möchte ich zu einer Veranstaltung alle zugehörigen Deliverables und deren Gewichtung aufgelistet bekommen, damit ich einen Überblick davon bekomme, welche Leistungen ich zum Bestehen der Veranstaltungen erfüllen muss.
 * **Abgegebene Bewertungen zu Deliverables**  
 Als **Student** möchte ich sehen, welche Deliverables bereits bewertet und mit welcher Niveaustufe diese bewertet wurden, damit ich mich über meinen aktuellen Leistungsstand informieren kann.
-* ** Kumuliertes Summe von den Bewertungen der Deliverables **  
+* **Kumulierte Summe von den Bewertungen der Deliverables**  
 Als **Student** möchte ich die Kumulierte Summe von den Bewertungen der Deliverables angezeigt bekommen, um mich über einen derzeitigen Bewertungsstand zu informieren
 ## Zu einem Deliverable
 * **Details zu einem Deliverable**  
