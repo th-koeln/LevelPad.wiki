@@ -19,7 +19,8 @@ Als **Student** möchte ich alle vergangenen Veranstaltungen angezeigt bekommen,
 Als **Student** möchte ich sehen an welche Veranstaltungen ich zur Zeit teilnehme, damit ich eine bessere Übersicht bekomme.
 * **Veranstaltungsinformationen**  
 Als Student möchte ich zu jeder Veranstaltung das Semester, die Bezeichnung und die zugehörigen Dozenten übersichtlich angezeigt bekommen, damit ich über alle wichtigen Daten informiert bin.
-##Zu einer Veranstaltung
+
+## Zu einer Veranstaltung
 * **Auflistung der Deliverables**  
 Als **Student** möchte ich zu einer Veranstaltung alle zugehörigen Deliverables und deren Gewichtung aufgelistet bekommen, damit ich einen Überblick davon bekomme, welche Leistungen ich zum Bestehen der Veranstaltungen erfüllen muss.
 * **Abgegebene Bewertungen zu Deliverables**  
