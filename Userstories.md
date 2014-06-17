@@ -28,7 +28,7 @@ Als **Student** möchte ich sehen, welche Deliverables bereits bewertet und mit 
 * **Kumulierte Summe von den Bewertungen der Deliverables**  
 Als **Student** möchte ich die Kumulierte Summe von den Bewertungen der Deliverables angezeigt bekommen, um mich über einen derzeitigen Bewertungsstand zu informieren
 
-## Deliverable
+## Zu einem Deliverable
 * **Details zu einem Deliverable**  
 Als **Student** möchte ich sehen mit welcher Niveaustufe ein Deliverable bewertet wurde *(und wer die Bewertung abgegeben hat?)*, damit ich mich über meinen Leistungsstand informieren kann.
 Als **Student** möchte ich die Kommentare, *(den Verfasser und das Verfassungsdatum?)* zu einem Deliverable sehen, die die Dozenten verfasst haben, um mich über ein detailliertes Feedback zu informieren.
