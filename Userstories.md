@@ -33,7 +33,7 @@ Als **Student** möchte ich die Kumulierte Summe von den Bewertungen der Deliver
 Als **Student** möchte ich sehen mit welcher Niveaustufe ein Deliverable bewertet wurde *(und wer die Bewertung abgegeben hat?)*, damit ich mich über meinen Leistungsstand informieren kann.
 * **Kommentare zu einem Deliverable**  
 Als **Student** möchte ich die Kommentare, *(den Verfasser und das Verfassungsdatum?)* zu einem Deliverable sehen, die die Dozenten verfasst haben, um mich über ein detailliertes Feedback zu informieren.
-* **Niveaustuven zu einem Deliverable**
+* **Niveaustuven zu einem Deliverable**  
 Als **Student** möchte ich die Niveaustufen, dazugehörigen Kriterien zu einem Deliverable sehen und welche Niveaustufe als "ausreichend" gilt, um mich über die Bewertungskriterien zu informieren.
 
 # Dozent
