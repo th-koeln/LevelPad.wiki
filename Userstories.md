@@ -1,7 +1,7 @@
 #Gast
 
 * **Authentifizierung**  
-Als **User** muss ich mich am System mit CampusID und Passwort authentifizieren, damit ich Zugriff auf das System bekomme und das System mir die für mich vorgesehen Zugriffsrechte zuweist.
+Als **User** muss ich mich am System mit CampusID und Passwort authentifizieren, damit ich Zugriff auf das System bekomme und das System mir die für mich vorgesehenen Zugriffsrechte zuweist.
 * **Registrierung**  
 Als **User** muss ich mich nach der ersten Authentifizierung mit vollem Namen und Matrikelnummer registrieren, damit im System alle nötigen Daten hinterlegt werden und ich weitere Funktionen des Systems nutzen kann.
 
