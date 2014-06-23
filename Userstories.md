@@ -107,7 +107,7 @@ Als **Dozent** möchte ich aus den Teilnehmern der Veranstaltung Teams bilden k�
 * **Teilnehmer zu Team hinzufügen und entfernen**  
 Als **Dozent** möchte ich Teilnehmer zu einem Team hinzufügen und entfernen können, um nachträglich Veränderungen an Team vorzunehmen.
 
-##Deliverables
+##Zu Deliverables
 * **Deliverables bewerten**  
 Als **Dozent** möchte ich Bewertungen zu Deliverables auf Basis der Niveaustufen abgeben, um Teams oder einzelne Teilnehmer zu bewerten.
 * **Bewertungen ändern**  
