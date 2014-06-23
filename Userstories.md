@@ -65,20 +65,37 @@ Als **Dozent** möchte ich die Veranstaltungen nach Jahrgang sortieren können, 
 Als **Dozent** möchte ich die Veranstaltungen alphabetisch nach Bezeichnung oder Kurznamen sortieren, um eine gewünschte Veranstaltung schneller zu finden
 * **Veranstaltungen als abgeschlossen markieren**  
 Als **Dozent** kann ich Veranstaltungen als "abgeschlossen" markieren, damit sie nicht mehr als "aktiv" angezeigt werden und damit gekennzeichnet werden, dass alle Bewertungen abgegeben wurden.
+* **Teilnehmer hinzufügen**  
+Als **Dozent** möchte ich Teilnehmer zu einer Veranstaltung hinzufügen, um von diesen Artefakte bewerten zu können.
+* **Teilnehmer entfernen**  
+Als **Dozent** möchte ich Teilnehmer von einer Veranstaltung entfernen, um die Anmeldung zu der Veranstaltung rückgängig zu machen.
+* **Anfrage von Teilnehmern annehmen**
+Als **Dozent** möchte ich die Anfragen zu einer Teilnahme an einer Veranstaltung annehmen, um von dem Teilnehmer Artefakte bewerten zu können.
+* **Mehrere / alle Anfragen von Teilnehmern annehmen**  
+Als **Dozent** möchte mehrere oder alle Anfragen von Teilnehmern auf einmal annehmen um Zeit zu sparen.
 
-##Zu Artefakten
-* **Artefakte erstellen**  
 
+##Zu Aufgaben
+* **Aufgabe erstellen**  
+Als **Dozent** kann ich eine Aufgabe mit Bezeichnung und Aufgabenstellung zu einer aktiven Veranstaltung erstellen, um die Aufgaben für eine Veranstaltung festzulegen.
+* **Aufgabe bearbeiten**  
+Als **Dozent** kann ich eine Aufgabe bearbeiten um Fehler zu korrigieren.
+* **Aufgabe löschen**  
+Als **Dozent** möchte ich eine Aufgabe löschen um Fehler zu korrigieren. Eine Aufgabe kann nur gelöscht werden, wenn noch keine von Studenten erstellten Aufgaben bewertet wurden.
+* **Gewichtung einer Aufgabe festlegen / ändern**  
+Als **Dozent** muss ich die Gewichtung für eine Aufgabe festlegen oder ändern können, um den Anteil an der Gesamtnote der Aufgabe zu definieren.
+* **Summe der Gewichtungen muss gültig sein (100%)**  
+Eine erstellte Aufgabe zu einer Veranstaltung kann erst dann bewertet werden, wenn die Summe der Gewichtungen von den einzelnen Aufgabenstellungen genau 100% beträgt.
+* **Aufgabe kopieren**  
+Als **Dozent** kann ich eine Aufgabe aus einer anderen Veranstaltung kopieren, damit ich sie als Vorlage für eine neue Veranstaltung benutzen kann.
 
 
 ##Zu Niveaustufen
-* **Niveaustufen kopieren aus einer anderen Veranstaltung**  
-Als **Dozent** kann ich das Niveaustufenmodell aus einer anderen Veranstaltung kopieren, damit ich es als Vorlage für eine neue Veranstaltung benutzen kann.
 * **Niveaustufe erstellen**  
-Als **Dozent** kann ich eine Niveaustufe mit Bezeichnung, Beschreibung und Stufe erstellen und einer Veranstaltung zuordnen, um Bewertungskriterien für diese Veranstaltung zu definieren.
+Als **Dozent** kann ich eine Niveaustufe mit Bezeichnung, Beschreibung und Stufe erstellen und einer Aufgabe zuordnen, um Bewertungskriterien für diese Aufgabe zu definieren.
 * **Niveaustufe bearbeiten**  
 Als **Dozent** muss ich eine Niveaustufe bearbeiten können, um Korrekturen vorzunehmen.
-* **Numerischen Werte der Niveaustufen**  
-Die numerischen Werte der Niveaustufen dürfen nicht doppelt vergeben werden und müssen eine kontinuierliche Reihenfolge haben, damit sie in sich konsistent sind.
+* **Numerischen Werte der Niveaustufen müssen gültig sein**  
+Die numerischen Werte der Niveaustufen dürfen nicht doppelt vergeben werden und müssen eine kontinuierliche Reihenfolge haben, damit sie in sich konsistent sind und eine ausgeführte Aufgabe bewertet werden kann.
 * **Niveaustufe als Schwellenwert festlegen**  
-Als **Dozent** muss ich eine Niveaustufe als Schwellenwert festlegen, um die minimalen Anforderungen zu definieren die ein Artefakt erfüllen muss.
+Als **Dozent** muss ich eine Niveaustufe als Schwellenwert festlegen, um die minimalen Anforderungen zu definieren die eine Aufgabe erfüllen muss. Diese Stufe definiert die Note 4.0. Anschließend kann erst eine ausgeführte Aufgabe bewertet werden.
