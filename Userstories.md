@@ -26,7 +26,7 @@ Als **Student** möchte ich zu einer Veranstaltung alle zugehörigen Deliverable
 * **Abgegebene Bewertungen zu Deliverables**  
 Als **Student** möchte ich sehen, welche Deliverables bereits bewertet und mit welcher Niveaustufe diese bewertet wurden, damit ich mich über meinen aktuellen Leistungsstand informieren kann.
 * **Kumulierte Summe von den Bewertungen der Deliverables**  
-Als **Student** möchte ich die Kumulierte Summe von den Bewertungen der Deliverables angezeigt bekommen, um mich über einen derzeitigen Bewertungsstand zu informieren.
+Als **Student** möchte ich die Kumulierte Summe von den Bewertungen der Deliverables angezeigt bekommen, um mich über meinen einen derzeitigen Bewertungsstand zu informieren.
 
 ## Zu einem Deliverable
 * **Details zu einem Deliverable**  
@@ -37,3 +37,48 @@ Als **Student** möchte ich die Kommentare, *(den Verfasser und das Verfassungsd
 Als **Student** möchte ich die Niveaustufen, dazugehörigen Kriterien zu einem Deliverable sehen und welche Niveaustufe als "ausreichend" gilt, um mich über die Bewertungskriterien zu informieren.
 
 # Dozent
+## Zu Modulen
+* **Module anlegen**  
+Als **Donzent** muss ich neue Module mit **Modulname** und **Kürzel** anlegen können, damit ich dazu gehörige bzw. darauf bezogene Veranstaltungen anlegen kann.
+* **Keine doppelten Modulbezeichnungen und Kürzel**
+Es dürfen keine doppelten Modulbezeichnungen und Kürzel vergeben werden, damit diese eindeutig und konsistent sind.
+* **Module bearbeiten**  
+Als **Donzent** muss ich bereits bestehende Module bearbeiten können um Fehler korrigieren zu können.
+* **Module löschen**
+Als **Dozent** muss ich Module löschen können, falls diese irrtümlich angelegt wurden.
+* **Module löschen zu denen noch keine Veranstaltungen existieren**  
+Es dürfen nur Module gelöscht werden wozu noch keine Veranstaltungen existieren, da keine Veranstaltungen ohne Module existieren können und auch keine Module gelöscht werden können zu denen weitere Daten zugeordnet sind.
+## Zu Veranstaltungen
+* **Veranstaltungen anlegen**  
+Als **Dozent** muss ich Veranstaltungen mit Jahrgang und Semester anlegen können und diese einem vorhandenen Modul zuordnen, damit ich Teilnehmer hinzufügen und diese bewerten kann.
+* **Veranstaltungen bearbeiten**  
+Als **Dozent** muss ich Veranstaltungen bearbeiten können um Fehler zu korrigieren.
+* **Veranstaltungen löschen, zu denen noch keine Teilnehmer existieren**  
+Als **Dozent** kann ich nur Veranstaltungen löschen zu denen noch keine Teilnehmer existieren.
+* **Anmeldung zur Veranstaltung deaktivieren**
+Als **Dozent** kann ich die Anmeldung zu einer Veranstaltung deaktivieren, damit sich zu einem späteren Zeitpunkt keine weiteren Studenten mehr anmelden können.
+* **Anmeldung zur Veranstaltung aktivieren**  
+Als **Dozent** kann ich die Anmeldung zur Veranstaltung aktivieren, um den Anmeldungszeitraum für die Veranstaltung auszuweiten.
+* **Veranstaltungen nach Jahrgang sortieren**  
+Als **Dozent** möchte ich die Veranstaltungen nach Jahrgang sortieren können, um sie in chronologischer Reihenfolge anzuzeigen und einen besseren Überblick zu bekommen. Dabei werden auch alle aktiven Veranstaltungen zuerst angezeigt.
+* **Veranstaltungen alphabetisch nach Bezeichung oder Kurzname sortieren**  
+Als **Dozent** möchte ich die Veranstaltungen alphabetisch nach Bezeichnung oder Kurznamen sortieren, um eine gewünschte Veranstaltung schneller zu finden
+* **Veranstaltungen als abgeschlossen markieren**  
+Als **Dozent** kann ich Veranstaltungen als "abgeschlossen" markieren, damit sie nicht mehr als "aktiv" angezeigt werden und damit gekennzeichnet werden, dass alle Bewertungen abgegeben wurden.
+
+##Zu Artefakten
+* **Artefakte erstellen**  
+
+
+
+##Zu Niveaustufen
+* **Niveaustufen kopieren aus einer anderen Veranstaltung**  
+Als **Dozent** kann ich das Niveaustufenmodell aus einer anderen Veranstaltung kopieren, damit ich es als Vorlage für eine neue Veranstaltung benutzen kann.
+* **Niveaustufe erstellen**  
+Als **Dozent** kann ich eine Niveaustufe mit Bezeichnung, Beschreibung und Stufe erstellen und einer Veranstaltung zuordnen, um Bewertungskriterien für diese Veranstaltung zu definieren.
+* **Niveaustufe bearbeiten**  
+Als **Dozent** muss ich eine Niveaustufe bearbeiten können, um Korrekturen vorzunehmen.
+* **Numerischen Werte der Niveaustufen**  
+Die numerischen Werte der Niveaustufen dürfen nicht doppelt vergeben werden und müssen eine kontinuierliche Reihenfolge haben, damit sie in sich konsistent sind.
+* **Niveaustufe als Schwellenwert festlegen**  
+Als **Dozent** muss ich eine Niveaustufe als Schwellenwert festlegen, um die minimalen Anforderungen zu definieren die ein Artefakt erfüllen muss.
