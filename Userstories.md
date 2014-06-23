@@ -48,6 +48,7 @@ Als **Donzent** muss ich bereits bestehende Module bearbeiten können um Fehler 
 Als **Dozent** muss ich Module löschen können, falls diese irrtümlich angelegt wurden.
 * **Module löschen zu denen noch keine Veranstaltungen existieren**  
 Es dürfen nur Module gelöscht werden wozu noch keine Veranstaltungen existieren, da keine Veranstaltungen ohne Module existieren können und auch keine Module gelöscht werden können zu denen weitere Daten zugeordnet sind.
+
 ## Zu Veranstaltungen
 * **Veranstaltungen anlegen**  
 Als **Dozent** muss ich Veranstaltungen mit Jahrgang und Semester anlegen können und diese einem vorhandenen Modul zuordnen, damit ich Teilnehmer hinzufügen und diese bewerten kann.
@@ -65,14 +66,6 @@ Als **Dozent** möchte ich die Veranstaltungen nach Jahrgang sortieren können, 
 Als **Dozent** möchte ich die Veranstaltungen alphabetisch nach Bezeichnung oder Kurznamen sortieren, um eine gewünschte Veranstaltung schneller zu finden
 * **Veranstaltungen als abgeschlossen markieren**  
 Als **Dozent** kann ich Veranstaltungen als "abgeschlossen" markieren, damit sie nicht mehr als "aktiv" angezeigt werden und damit gekennzeichnet werden, dass alle Bewertungen abgegeben wurden.
-* **Teilnehmer hinzufügen**  
-Als **Dozent** möchte ich Teilnehmer zu einer Veranstaltung hinzufügen, um von diesen Artefakte bewerten zu können.
-* **Teilnehmer entfernen**  
-Als **Dozent** möchte ich Teilnehmer von einer Veranstaltung entfernen, um die Anmeldung zu der Veranstaltung rückgängig zu machen.
-* **Anfrage von Teilnehmern annehmen**
-Als **Dozent** möchte ich die Anfragen zu einer Teilnahme an einer Veranstaltung annehmen, um von dem Teilnehmer Artefakte bewerten zu können.
-* **Mehrere / alle Anfragen von Teilnehmern annehmen**  
-Als **Dozent** möchte mehrere oder alle Anfragen von Teilnehmern auf einmal annehmen um Zeit zu sparen.
 
 
 ##Zu Aufgaben
@@ -92,10 +85,50 @@ Als **Dozent** kann ich eine Aufgabe aus einer anderen Veranstaltung kopieren, d
 
 ##Zu Niveaustufen
 * **Niveaustufe erstellen**  
-Als **Dozent** kann ich eine Niveaustufe mit Bezeichnung, Beschreibung und Stufe erstellen und einer Aufgabe zuordnen, um Bewertungskriterien für diese Aufgabe zu definieren.
+Als **Dozent** möchte ich eine Niveaustufe mit Bezeichnung, Beschreibung und Stufe erstellen und einer Aufgabe zuordnen, um Bewertungskriterien für diese Aufgabe zu definieren.
 * **Niveaustufe bearbeiten**  
 Als **Dozent** muss ich eine Niveaustufe bearbeiten können, um Korrekturen vorzunehmen.
 * **Numerischen Werte der Niveaustufen müssen gültig sein**  
 Die numerischen Werte der Niveaustufen dürfen nicht doppelt vergeben werden und müssen eine kontinuierliche Reihenfolge haben, damit sie in sich konsistent sind und eine ausgeführte Aufgabe bewertet werden kann.
 * **Niveaustufe als Schwellenwert festlegen**  
 Als **Dozent** muss ich eine Niveaustufe als Schwellenwert festlegen, um die minimalen Anforderungen zu definieren die eine Aufgabe erfüllen muss. Diese Stufe definiert die Note 4.0. Anschließend kann erst eine ausgeführte Aufgabe bewertet werden.
+
+##Zu Teilnehmern
+* **Teilnehmer hinzufügen**  
+Als **Dozent** möchte ich Teilnehmer zu einer Veranstaltung hinzufügen, um von diesen Deliverables bewerten zu können.
+* **Teilnehmer entfernen**  
+Als **Dozent** möchte ich Teilnehmer von einer Veranstaltung entfernen, um die Anmeldung zu der Veranstaltung rückgängig zu machen.
+* **Anfrage von Teilnehmern annehmen**
+Als **Dozent** möchte ich die Anfragen zu einer Teilnahme an einer Veranstaltung annehmen, um von dem Teilnehmer Deliverables bewerten zu können.
+* **Mehrere / alle Anfragen von Teilnehmern annehmen**  
+Als **Dozent** möchte ich mehrere oder alle Anfragen von Teilnehmern auf einmal annehmen um Zeit zu sparen.
+* **Teams aus Teilnehmern bilden**  
+Als **Dozent** möchte ich aus den Teilnehmern der Veranstaltung Teams bilden können, damit ich ein Deliverable bewerten kann, das von mehreren Teilnehmern gemeinsam erstellt wurde.
+* **Teilnehmer zu Team hinzufügen und entfernen**  
+Als **Dozent** möchte ich Teilnehmer zu einem Team hinzufügen und entfernen können, um nachträglich Veränderungen an Team vorzunehmen.
+
+##Deliverables
+* **Deliverables bewerten**  
+Als **Dozent** möchte ich Bewertungen zu Deliverables auf Basis der Niveaustufen abgeben, um Teams oder einzelne Teilnehmer zu bewerten.
+* **Bewertungen ändern**  
+Als Donzent möchte ich Bewertungen zu Deliverables ändern können, um Fehler zu korrigieren.
+* **Bewertung von mehreren Dozenten**  
+Ein Deliverable, das ein Team oder Teilnehmer abgeliefert hat, kann von mehreren Dozenten bewertet werden.
+* **Berechnung aus mehreren Bewertungen zu einem Deliverable**
+Die endgültige Bewertung zu einem Deliverable wird aus dem Durchnitt der einzelnen Bewertungen von den Dozenten berechnet. 
+* **Bewertungen löschen**  
+Als Dozent kann ich meine eigenen Bewertungen löschen, um Fehler zu korrigieren.
+* **Kommentare zu Bewertungen**
+Als Dozent kann ich ein oder mehrere Kommentare zu einer Bewertung erstellen, um ergänzende Bemerkungen zu einer Bewertung hinzuzufügen
+*  **Kommentare nur für Dozenten sichtbar**  
+Als Dozent kann ich Kommentare nur für Dozenten sichtbar schalten, um Bemerkungen hinzufügen kann, die für die Teilnehmer nicht gelesen werden sollen.
+
+***
+**Folgendes gilt es noch zu überlegen, wie es im Datenmodell und der Anwendung abgebildet wird:**  
+
+* Jedes Projekt hat die gleichen Deliverables und ist einem Team zugeordnet. 
+* Wobei sich die Themen der Projekte unterscheiden.
+* Zu manchen Deliverables erhält jedes Teammitglied die gleiche Bewertung und zu manchen erhält jedes Teammitglied eine individuelle Note. 
+* Dann exisiteren ggf. Deliverables die nicht dem Projekt zugeordnet sind und Einzelleistungen sind.
+* Projekte sind bspw. die GdvK-Projekte am Ende der Veranstaltung, und Einzelleistungen die Gestaltungsaufgaben zu Anfang der Veranstaltung.
+* Jedes Teammitglied kann eine individuelle Leistungsmatrix zu den Deliverables abgeben.
