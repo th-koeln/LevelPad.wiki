@@ -10,7 +10,7 @@ Als **User** muss ich mich nach der ersten Authentifizierung mit vollem Namen un
 * **Übersicht der aktuellen Veranstaltungen**  
 Als **Student** möchte ich alle aktuellen Veranstaltungen angezeigt bekommen, damit ich sehen kann welche Veranstaltungen gerade oder in naher Zukunft angeboten werden.  
 * **Aktuelle Veranstaltung Anmelde-Status**  
-Als **Student** muss der Status der aktuellen Veranstaltungen sichtbar sein, damit ich sehen kann, für welche Veranstaltungen ich mich anmelden kann.
+Als **Student** muss mir der aktuelle Status der Veranstaltungen ersichtlich sein, damit ich sehen kann, für welche Veranstaltungen ich mich anmelden kann.
 * **Anmeldung zur Veranstaltung**  
 Als **Student** möchte ich mich für eine angebotene Veranstaltung anmelden können, damit ich weitere Funktionen nutzen kann.
 * **Übersicht über vergangenen Veranstaltungen an denen teilgenommen wurde**  
@@ -18,7 +18,10 @@ Als **Student** möchte ich alle vergangenen Veranstaltungen angezeigt bekommen,
 * **Übersicht angemeldete Veranstaltungen**  
 Als **Student** möchte ich sehen an welche Veranstaltungen ich zur Zeit teilnehme, damit ich eine bessere Übersicht bekomme.
 * **Veranstaltungsinformationen**  
-Als Student möchte ich zu jeder Veranstaltung das Semester, die Bezeichnung und die zugehörigen Dozenten übersichtlich angezeigt bekommen, damit ich über alle wichtigen Daten informiert bin.
+Als Student möchte ich zu jeder Veranstaltung das Semester, die Bezeichnung, das Veranstaltungskürzel und die zugehörigen Dozenten übersichtlich angezeigt bekommen, damit ich über alle wichtigen Daten informiert bin.
+* **Veranstaltungen sortieren**  
+Als Student möchte ich die Veranstaltungen chronologisch nach Jahr oder nach Veranstaltungsbezeichnung oder Veranstaltungskürzel sortieren können, um die gewünschte Veranstaltung schnell zu finden.
+
 
 ## Zu einer Veranstaltung
 * **Auflistung der Deliverables**  
@@ -32,7 +35,7 @@ Als **Student** möchte ich die Kumulierte Summe von den Bewertungen der Deliver
 * **Details zu einem Deliverable**  
 Als **Student** möchte ich sehen mit welcher Niveaustufe ein Deliverable bewertet wurde *(und wer die Bewertung abgegeben hat?)*, damit ich mich über meinen Leistungsstand informieren kann.
 * **Kommentare zu einem Deliverable**  
-Als **Student** möchte ich die Kommentare, *(den Verfasser und das Verfassungsdatum?)* zu einem Deliverable sehen, die die Dozenten verfasst haben, um mich über ein detailliertes Feedback zu informieren.
+Als **Student** möchte ich die Kommentare, *(Auch die Verfasser und  Verfassungsdaten?)* zu einem Deliverable sehen, die die Dozenten verfasst haben, um mich über ein detailliertes Feedback zu informieren.
 * **Niveaustuven zu einem Deliverable**  
 Als **Student** möchte ich die Niveaustufen, dazugehörigen Kriterien zu einem Deliverable sehen und welche Niveaustufe als "ausreichend" gilt, um mich über die Bewertungskriterien zu informieren.
 
@@ -40,14 +43,14 @@ Als **Student** möchte ich die Niveaustufen, dazugehörigen Kriterien zu einem 
 ## Zu Modulen
 * **Module anlegen**  
 Als **Donzent** muss ich neue Module mit **Modulname** und **Kürzel** anlegen können, damit ich dazu gehörige bzw. darauf bezogene Veranstaltungen anlegen kann.
-* **Keine doppelten Modulbezeichnungen und Kürzel**
+* **Keine doppelten Modulbezeichnungen und Kürzel**  
 Es dürfen keine doppelten Modulbezeichnungen und Kürzel vergeben werden, damit diese eindeutig und konsistent sind.
 * **Module bearbeiten**  
 Als **Donzent** muss ich bereits bestehende Module bearbeiten können um Fehler korrigieren zu können.
-* **Module löschen**
+* **Module löschen**  
 Als **Dozent** muss ich Module löschen können, falls diese irrtümlich angelegt wurden.
 * **Module löschen zu denen noch keine Veranstaltungen existieren**  
-Es dürfen nur Module gelöscht werden wozu noch keine Veranstaltungen existieren, da keine Veranstaltungen ohne Module existieren können und auch keine Module gelöscht werden können zu denen weitere Daten zugeordnet sind.
+Es dürfen nur Module gelöscht werden wozu noch keine Veranstaltungen existieren, da keine Module gelöscht werden sollen zu denen weitere Daten zugeordnet sind.
 
 ## Zu Veranstaltungen
 * **Veranstaltungen anlegen**  
@@ -61,7 +64,7 @@ Als **Dozent** kann ich die Anmeldung zu einer Veranstaltung deaktivieren, damit
 * **Anmeldung zur Veranstaltung aktivieren**  
 Als **Dozent** kann ich die Anmeldung zur Veranstaltung aktivieren, um den Anmeldungszeitraum für die Veranstaltung auszuweiten.
 * **Veranstaltungen nach Jahrgang sortieren**  
-Als **Dozent** möchte ich die Veranstaltungen nach Jahrgang sortieren können, um sie in chronologischer Reihenfolge anzuzeigen und einen besseren Überblick zu bekommen. Dabei werden auch alle aktiven Veranstaltungen zuerst angezeigt.
+Als **Dozent** möchte ich die Veranstaltungen nach Jahrgang sortieren können, um sie in chronologischer Reihenfolge anzuzeigen und einen besseren Überblick zu bekommen. Dabei werden alle aktiven Veranstaltungen zuerst angezeigt.
 * **Veranstaltungen alphabetisch nach Bezeichung oder Kurzname sortieren**  
 Als **Dozent** möchte ich die Veranstaltungen alphabetisch nach Bezeichnung oder Kurznamen sortieren, um eine gewünschte Veranstaltung schneller zu finden
 * **Veranstaltungen als abgeschlossen markieren**  
@@ -74,13 +77,13 @@ Als **Dozent** kann ich eine Aufgabe mit Bezeichnung und Aufgabenstellung zu ein
 * **Aufgabe bearbeiten**  
 Als **Dozent** kann ich eine Aufgabe bearbeiten um Fehler zu korrigieren.
 * **Aufgabe löschen**  
-Als **Dozent** möchte ich eine Aufgabe löschen um Fehler zu korrigieren. Eine Aufgabe kann nur gelöscht werden, wenn noch keine von Studenten erstellten Aufgaben bewertet wurden.
+Als **Dozent** möchte ich eine Aufgabe löschen um Fehler zu korrigieren. Eine Aufgabe kann nur gelöscht werden, wenn noch keine von Studenten erstellten Deliverables bewertet wurden.
 * **Gewichtung einer Aufgabe festlegen / ändern**  
 Als **Dozent** muss ich die Gewichtung für eine Aufgabe festlegen oder ändern können, um den Anteil an der Gesamtnote der Aufgabe zu definieren.
 * **Summe der Gewichtungen muss gültig sein (100%)**  
 Eine erstellte Aufgabe zu einer Veranstaltung kann erst dann bewertet werden, wenn die Summe der Gewichtungen von den einzelnen Aufgabenstellungen genau 100% beträgt.
 * **Aufgabe kopieren**  
-Als **Dozent** kann ich eine Aufgabe aus einer anderen Veranstaltung kopieren, damit ich sie als Vorlage für eine neue Veranstaltung benutzen kann.
+Als **Dozent** kann ich eine Aufgabe aus einer anderen Veranstaltung kopieren, damit ich sie als Vorlage für eine neue Veranstaltung benutzen kann. Dabei werden auch die für diese Aufgabe definierten Niveaustufen mit kopiert.
 
 
 ##Zu Niveaustufen
@@ -121,7 +124,7 @@ Als Dozent kann ich meine eigenen Bewertungen löschen, um Fehler zu korrigieren
 * **Kommentare zu Bewertungen**
 Als Dozent kann ich ein oder mehrere Kommentare zu einer Bewertung erstellen, um ergänzende Bemerkungen zu einer Bewertung hinzuzufügen
 *  **Kommentare nur für Dozenten sichtbar**  
-Als Dozent kann ich Kommentare nur für Dozenten sichtbar schalten, um Bemerkungen hinzufügen kann, die für die Teilnehmer nicht gelesen werden sollen.
+Als Dozent kann ich Kommentare nur für Dozenten sichtbar schalten, um Bemerkungen hinzufügen, die für die Teilnehmer nicht gelesen werden sollen.	
 
 ***
 **Folgendes gilt es noch zu überlegen, wie es im Datenmodell und der Anwendung abgebildet wird:**  
@@ -130,5 +133,6 @@ Als Dozent kann ich Kommentare nur für Dozenten sichtbar schalten, um Bemerkung
 * Wobei sich die Themen der Projekte unterscheiden.
 * Zu manchen Deliverables erhält jedes Teammitglied die gleiche Bewertung und zu manchen erhält jedes Teammitglied eine individuelle Note. 
 * Dann exisiteren ggf. Deliverables die nicht dem Projekt zugeordnet sind und Einzelleistungen sind.
+* Zu den Deliverables von Projekten zu denen es **keine individuelle Note** gibt, kann der Workloadanteil für ein Teammitglied festgelegt werden. Hier stellt sich die Frage, wie dieser Workloadanteil in die Note eingerechnet werden soll.
 * Projekte sind bspw. die GdvK-Projekte am Ende der Veranstaltung, und Einzelleistungen die Gestaltungsaufgaben zu Anfang der Veranstaltung.
-* Jedes Teammitglied kann eine individuelle Leistungsmatrix zu den Deliverables abgeben.
+* Zu den vorgegebenen Aufgaben können noch Zusatzleistungen erbracht werden, die Sonderpunkte ergeben. Hier ist die Frage, in wiefern diese Sonderpunkte in die Note mit einberechnet werden.
