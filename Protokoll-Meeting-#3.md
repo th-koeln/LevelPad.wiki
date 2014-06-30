@@ -1,4 +1,4 @@
-Skype Meeting mit Volker Schaefer und Dominik Schilling.
+Skype Meeting mit Volker Schaefer und Dominik Schilling.  
 Datum: 24.06.2014
 
 ## Bewertung
