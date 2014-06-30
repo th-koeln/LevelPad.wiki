@@ -105,9 +105,9 @@ Als **Dozent** möchte ich Teilnehmer von einer Veranstaltung entfernen, um die 
 Als **Dozent** möchte ich die Anfragen zu einer Teilnahme an einer Veranstaltung annehmen, um von dem Teilnehmer Deliverables bewerten zu können.
 * **Mehrere / alle Anfragen von Teilnehmern annehmen**  
 Als **Dozent** möchte ich mehrere oder alle Anfragen von Teilnehmern auf einmal annehmen um Zeit zu sparen.
--(* **Teams aus Teilnehmern bilden**)-  
--(Als **Dozent** möchte ich aus den Teilnehmern der Veranstaltung Teams bilden können, damit ich ein Deliverable bewerten kann, das von mehreren Teilnehmern gemeinsam erstellt wurde.)-
-~~* **Teilnehmer zu Team hinzufügen und entfernen**  ~~
+* ~~**Teams aus Teilnehmern bilden**~~  
+* ~~Als **Dozent** möchte ich aus den Teilnehmern der Veranstaltung Teams bilden können, damit ich ein Deliverable bewerten kann, das von mehreren Teilnehmern gemeinsam erstellt wurde.~~
+* ~~**Teilnehmer zu Team hinzufügen und entfernen**  ~~
 ~~Als **Dozent** möchte ich Teilnehmer zu einem Team hinzufügen und entfernen können, um nachträglich Veränderungen an Team vorzunehmen.~~
 
 ##Zu Deliverables
@@ -129,10 +129,10 @@ Als Dozent kann ich Kommentare nur für Dozenten sichtbar schalten, um Bemerkung
 ***
 **Folgendes gilt es noch zu überlegen, wie es im Datenmodell und der Anwendung abgebildet wird:**  
 
-~~* Jedes Projekt hat die gleichen Deliverables und ist einem Team zugeordnet. ~~
-~~* Wobei sich die Themen der Projekte unterscheiden.~~
-* Zu manchen Deliverables erhält jedes Teammitglied die gleiche Bewertung und zu manchen erhält jedes Teammitglied eine individuelle Note. ~~
-~~* Dann exisiteren ggf. Deliverables die nicht dem Projekt zugeordnet sind und Einzelleistungen sind.~~
-~~* Zu den Deliverables von Projekten zu denen es **keine individuelle Note** gibt, kann der Workloadanteil für ein Teammitglied festgelegt werden. Hier stellt sich die Frage, wie dieser Workloadanteil in die Note eingerechnet werden soll.~~
-~~* Projekte sind bspw. die GdvK-Projekte am Ende der Veranstaltung, und Einzelleistungen die Gestaltungsaufgaben zu Anfang der Veranstaltung.~~
-~~* Zu den vorgegebenen Aufgaben können noch Zusatzleistungen erbracht werden, die Sonderpunkte ergeben. Hier ist die Frage, in wiefern diese Sonderpunkte in die Note mit einberechnet werden. )-
+* ~~Jedes Projekt hat die gleichen Deliverables und ist einem Team zugeordnet.~~
+* ~~Wobei sich die Themen der Projekte unterscheiden.~~
+* ~~Zu manchen Deliverables erhält jedes Teammitglied die gleiche Bewertung und zu manchen erhält jedes Teammitglied eine individuelle Note.~~
+* ~~Dann exisiteren ggf. Deliverables die nicht dem Projekt zugeordnet sind und Einzelleistungen sind.~~
+* ~~Zu den Deliverables von Projekten zu denen es **keine individuelle Note** gibt, kann der Workloadanteil für ein Teammitglied festgelegt werden. Hier stellt sich die Frage, wie dieser Workloadanteil in die Note eingerechnet werden soll.~~
+* ~~Projekte sind bspw. die GdvK-Projekte am Ende der Veranstaltung, und Einzelleistungen die Gestaltungsaufgaben zu Anfang der Veranstaltung.~~
+* ~~Zu den vorgegebenen Aufgaben können noch Zusatzleistungen erbracht werden, die Sonderpunkte ergeben. Hier ist die Frage, in wiefern diese Sonderpunkte in die Note mit einberechnet werden.~~
