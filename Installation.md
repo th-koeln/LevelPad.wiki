@@ -22,6 +22,12 @@
 $ git clone git@github.com:fh-koeln/LevelPad.git
 ```
 
+oder
+
+```bash
+$ git clone https://github.com/fh-koeln/LevelPad.git
+```
+
 ### Dependencies
 
 ```bash
