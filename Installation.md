@@ -1,26 +1,24 @@
-# Vorbereitungen
-
-## Node.js
+### Node.js
 
 [Herunterladen](http://nodejs.org/download/) und installieren.
 
-## MongoDB
+### MongoDB
 
 [Herunterladen](http://www.mongodb.org/downloads) und installieren.
 
-## Heroku
+### Heroku
 
 * [Account anlegen](https://www.heroku.com/)
 * [Toolbet](https://devcenter.heroku.com/articles/quickstart#step-2-install-the-heroku-toolbelt) installieren
 * Anfrage an @jerolimov oder @ocean90 stellen, um dem LevelPad als Collaborator hinzugefügt zu werden
 
-## git Repo clonen
+### git Repo clonen
 
 ```bash
 $ git clone git@github.com:fh-koeln/LevelPad.git
 ```
 
-## Dependencies
+### Dependencies
 
 ```bash
 $ cd LevelPad
