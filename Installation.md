@@ -10,4 +10,16 @@
 
 ## git Repo clonen
 
-`git clone git@github.com:fh-koeln/LevelPad.git`
+```bash
+$ git clone git@github.com:fh-koeln/LevelPad.git
+```
+
+## Dependencies
+
+```bash
+$ cd LevelPad
+$ npm install
+$ npm install -g nodemon
+$ npm install -g mocha
+$ npm install -g bower
+```
