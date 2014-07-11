@@ -1,3 +1,7 @@
+### Vorbereitung
+
+* [git](http://git-scm.com/) und git Bash ist vorhanden
+
 ### Node.js
 
 [Herunterladen](http://nodejs.org/download/) und installieren.
