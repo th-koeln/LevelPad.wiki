@@ -12,6 +12,7 @@
 
 * [Account anlegen](https://www.heroku.com/)
 * [Toolbet](https://devcenter.heroku.com/articles/quickstart#step-2-install-the-heroku-toolbelt) installieren
+* Anfrage an @jerolimov oder @ocean90 stellen, um dem LevelPad als Collaborator hinzugefügt zu werden
 
 ## git Repo clonen
 
