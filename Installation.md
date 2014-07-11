@@ -8,6 +8,11 @@
 
 [Herunterladen](http://www.mongodb.org/downloads) und installieren.
 
+## Heroku
+
+* [Account anlegen](https://www.heroku.com/)
+* [Toolbet](https://devcenter.heroku.com/articles/quickstart#step-2-install-the-heroku-toolbelt) installieren
+
 ## git Repo clonen
 
 ```bash
